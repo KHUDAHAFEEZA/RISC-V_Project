@@ -17,7 +17,7 @@ module riscv_soc (
         if (rst)
             pc_reg <= 0;
         else if (branch_taken)
-            pc_reg <= pc_reg + 4; // In real case, use branch target
+            pc_reg <= pc_reg + 4; 
         else
             pc_reg <= pc_reg + 4;
     end

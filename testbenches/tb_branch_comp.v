@@ -1,4 +1,3 @@
-// tb_branch_comp.v
 `timescale 1ns/1ps
 
 module tb_branch_comp;

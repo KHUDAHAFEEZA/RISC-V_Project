@@ -1,4 +1,3 @@
-// instruction_memory.v
 module instruction_memory (
     input [31:0] addr,              // PC address
     output [31:0] instruction       // Output instruction
@@ -7,9 +6,7 @@ module instruction_memory (
     reg [31:0] memory [0:255];      // 256 x 32-bit instruction memory
 
     initial begin
-        // Initialize some instructions manually for now
-        // You can later load from file using $readmemh if needed
-
+        
         // ADD x5 = x1 + x2
         memory[0] = 32'b0000000_00010_00001_000_00101_0110011;
 

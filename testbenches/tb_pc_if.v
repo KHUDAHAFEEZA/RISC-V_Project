@@ -1,4 +1,3 @@
-// testbenches/tb_pc_if.v
 `timescale 1ns / 1ps
 
 module tb_pc_if;

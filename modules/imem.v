@@ -1,4 +1,3 @@
-// imem.v - Instruction Memory with Sum Program
 module imem (
     input  [31:0] addr,
     output [31:0] instr
@@ -7,14 +6,7 @@ module imem (
     reg [31:0] memory [0:255];
 
     initial begin
-        // --- Program Start ---
-        // Registers used:
-        // t0 = loop counter
-        // t1 = base address (0x0)
-        // t2 = sum
-        // t3 = temporary for loaded value
-        // t4 = limit (5)
-
+        
         // li t0, 0        ; loop counter = 0
         memory[0] = 32'h00000293; // addi t0, x0, 0
 

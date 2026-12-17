@@ -1,4 +1,3 @@
-// branch_comp.v
 module branch_comp (
     input  [31:0] rs1,
     input  [31:0] rs2,

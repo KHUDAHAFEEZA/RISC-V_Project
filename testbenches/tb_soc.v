@@ -43,7 +43,7 @@ module tb_soc;
         $dumpvars(1, tb_soc.dut.dp.rf.regs[6]);   // x6 (t1)
         $dumpvars(1, tb_soc.dut.dp.rf.regs[7]);   // x7 (t2)
 
-        // Argument registers (commonly used for return values and function args)
+        // Argument registers 
         $dumpvars(1, tb_soc.dut.dp.rf.regs[10]);  // a0
         $dumpvars(1, tb_soc.dut.dp.rf.regs[11]);  // a1
         $dumpvars(1, tb_soc.dut.dp.rf.regs[12]);  // a2

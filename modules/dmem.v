@@ -1,4 +1,3 @@
-// dmem.v - Data Memory with Preloaded Array
 module dmem (
     input         clk,
     input         mem_write,

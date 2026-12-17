@@ -1,4 +1,3 @@
-// soc_monitor.v
 module soc_monitor(
     input clk,
     input rst,
@@ -20,7 +19,7 @@ always @(posedge clk) begin
     if (!rst) begin
         $display("PC=%h | INSTR=%h", pc, instr);
 
-        // show register state (partial)
+        / show register state (partial)
         $display("x1=%h x2=%h x3=%h x4=%h x5=%h x6=%h x7=%h", 
                   reg_x1, reg_x2, reg_x3, reg_x4, reg_x5, reg_x6, reg_x7);
 

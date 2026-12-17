@@ -23,8 +23,8 @@ datapath u_dp (
     .pc(pc),
     .alu_result(alu_result),
     .branch_taken(branch_taken),
-    .jump(jump),                 // NEW
-    .jump_target(jump_target)    // NEW
+    .jump(jump),                 
+    .jump_target(jump_target)    
 );
 
 // IF stage
@@ -32,9 +32,9 @@ if_stage u_if (
     .clk(clk),
     .rst(rst),
     .branch_taken(branch_taken),
-    .branch_offset(imm_branch),  // whatever you were feeding before for branches
-    .jump(jump),                 // NEW
-    .jump_target(jump_target),   // NEW
+    .branch_offset(imm_branch),  
+    .jump(jump),                 
+    .jump_target(jump_target),   
     .pc(pc),
     .instr(instr)
 );
@@ -44,7 +44,7 @@ if_stage u_if (
         .clk(clk),
         .rst(rst),
         .branch_taken(branch_taken),
-        .imm(32'd0),  // for now, no actual PC branch jump
+        .imm(32'd0),  
         .pc(pc),
         .instr(instruction)
     );
@@ -84,7 +84,7 @@ if_stage u_if (
         .dmem_addr(dmem_addr),
         .dmem_wdata(dmem_wdata),
      .dmem_we(dmem_we),
-    // tap register file outputs (add in regfile.v if not exposed)
+    // tap register file outputs 
     .reg_x1(datapath_inst.rf.regs[1]),
     .reg_x2(datapath_inst.rf.regs[2]),
     .reg_x3(datapath_inst.rf.regs[3]),

@@ -1,5 +1,3 @@
-// pc_if.v — PC update with priority: JUMP > BRANCH > +4
-
 module if_stage (
     input         clk,
     input         rst,
