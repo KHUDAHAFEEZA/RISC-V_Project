@@ -1,20 +1,13 @@
-# Compiled Verilog simulation files
 *.vvp
-*.out
-
-# Generated simulation waveforms
 *.vcd
-*.fst
-*.lxt
-*.lxt2
-
-# Log and temporary files
+*.jou
 *.log
-*.tmp
-
-# Operating system files
-.DS_Store
-Thumbs.db
-
-# VS Code local settings
-.vscode/
+*.str
+*.wdb
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+.gen/
